@@ -1,8 +1,1 @@
-*.log
-.env
-.env.*
-*.tmp
-*.swp
-.DS_Store
-__pycache__/
-node_modules/
+
